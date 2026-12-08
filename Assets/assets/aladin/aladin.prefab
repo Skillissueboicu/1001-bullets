@@ -135,7 +135,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::playermovescript
   Speed: 9
-  PlayerHp: 0
+  PlayerHp: 1
 --- !u!61 &-326117070106021197
 BoxCollider2D:
   m_ObjectHideFlags: 0
