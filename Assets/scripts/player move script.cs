@@ -1,8 +1,11 @@
+using Unity.VisualScripting;
 using UnityEngine;
+using UnityEngine.VFX;
 
 public class playermovescript : MonoBehaviour
 {
     [SerializeField] private float Speed = 9;
+    [SerializeField] private GameObject Bulletprefab;
     public int PlayerHp = 1;
     Rigidbody2D Rb ;
 
@@ -37,6 +40,10 @@ public class playermovescript : MonoBehaviour
         if (PlayerHp <= 0)
         {
             Destroy(gameObject);
+        }
+        if (Input.GetKeyDown(KeyCode.Space))
+        {
+            Instantiate(Bulletprefab);
         }
     }
 

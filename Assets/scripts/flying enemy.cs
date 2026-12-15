@@ -26,7 +26,6 @@ Rigidbody2D Rb ;
     void Update()
     {
         Vector2 retning = new Vector2(0, 0);
-        retning *= Speed;
         if (direction == 1)
         {
             retning += new Vector2(-3f, 0f);
@@ -35,6 +34,7 @@ Rigidbody2D Rb ;
         {
             retning += new Vector2(3f, 0f);
         }
+        retning *= Speed;
         Rb.linearVelocity = retning;
     }
 }

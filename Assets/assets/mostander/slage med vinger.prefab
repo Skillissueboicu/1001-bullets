@@ -110,6 +110,8 @@ MonoBehaviour:
   playermovescript: {fileID: 7884806452444643626, guid: db14d1033afa12e45b38244a69ee3b3d, type: 3}
   EnemyHp: 1
   Demage: 1
+  direction: 1
+  Speed: 1
 --- !u!61 &934248630647964375
 BoxCollider2D:
   m_ObjectHideFlags: 0

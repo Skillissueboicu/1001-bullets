@@ -135,6 +135,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::playermovescript
   Speed: 9
+  Bulletdemage: 1
+  Bulletprefab: {fileID: 1206452834626403837, guid: a11d61dd3c644c940a1fc5938b17b50e, type: 3}
   PlayerHp: 1
 --- !u!61 &-326117070106021197
 BoxCollider2D:
